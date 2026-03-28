@@ -2,7 +2,7 @@ Welcome to the CLEAR Wiki!
 
 Here, you will find the documentation of our features, which are divided into several sections below:
 
-[Menu](https://github.com/ChaseDow/senior_capstone/wiki/Documents)<br>
+[Menu](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)<br>
 
 [Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)<br>
 

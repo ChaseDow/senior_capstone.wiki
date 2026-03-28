@@ -4,7 +4,7 @@ The events page is where users can add events to their planner. Events refer to 
   <img src="https://github.com/user-attachments/assets/6a7494d0-2d8c-488c-9f96-010c8cbff670" width="100%" style="max-width:900px;">
 </p>
 
-###  Creating an Event 
+##  Creating an Event 
 
 There are two options for creating an event: manual and RSS import. 
 

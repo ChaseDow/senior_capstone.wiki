@@ -3,7 +3,7 @@
 * [Home](https://github.com/ChaseDow/senior_capstone/wiki)
 
 **Menu**
-* [Dashboard](https://github.com/ChaseDow/senior_capstone/wiki/Documents)
+* [Dashboard](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)
 * [Schedule](https://github.com/ChaseDow/senior_capstone/wiki/Schedule)
 * [Agenda](https://github.com/ChaseDow/senior_capstone/wiki/Agenda)
 * [Courses](https://github.com/ChaseDow/senior_capstone/wiki/Courses)

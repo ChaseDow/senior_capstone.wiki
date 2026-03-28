@@ -1,4 +1,4 @@
-Welcome to the CLEAR Wiki!
+## Welcome to the CLEAR Wiki!
 
 Here, you will find the documentation of our features, which are divided into several sections below:
 

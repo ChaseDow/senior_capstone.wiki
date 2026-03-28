@@ -4,4 +4,4 @@ The dashboard is a hub where users get the main functionality of the app all in 
 
 There is also an option to be able to add events through this page as well. To do this, you can hover on a timeslot in the calendar which will create a hover effect (shown below). Then, you can click it which will put you on the create event page.
 
-<img width="1380" height="1092" alt="image" src="https://github.com/user-attachments/assets/55138270-fd03-4462-a2a7-3dbb12d5fb58" />
+<img width="1035" height="819" alt="image" src="https://github.com/user-attachments/assets/55138270-fd03-4462-a2a7-3dbb12d5fb58" />

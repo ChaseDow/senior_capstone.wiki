@@ -1,6 +1,24 @@
 ## Sprint 4
+- Added toast notifications
+- Past activities are now be dulled out on Dashboard
+- Added Work Shifts
+- Added RSS import for events
+- Updated UI on all pages
+- Added duration option for courses/events
+- Added activity timer on Agenda Panel
+- Fixed bug where text boxes flash during autocomplete on WebKit based Browsers (such as Chrome and Safari)
+- Added Projects (user collaboration feature)
+- Added Themes
+- Added "Create Event" and "Edit Event" tools for AI
+- Updated UI for AI Chat
+- Added AI Button
+- Added Draft System on Dashboard
+- Added Course Item Parsing in Syllabus
+- Added User Notifications
+- Changed to Gemini for AI Chatting
 
 ## Sprint 3
+- Added Course Items
 - Fixed courses on the Dashboard disappearing when an event is deleted (until you refresh the page)
 - Fixed "content missing" for updated courses/events on Dashboard when Previous/Today/Next buttons were pressed 
 - Fixed events disappearing when courses disappear and vise versa

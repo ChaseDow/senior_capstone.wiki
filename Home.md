@@ -1,3 +1,5 @@
+Welcome to the CLEAR Wiki!
+
 Here, you will find the documentation of our features, which are divided into several sections below:
 
 [Menu](https://github.com/ChaseDow/senior_capstone/wiki/Documents)<br>

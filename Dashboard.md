@@ -12,6 +12,17 @@ There is also an option to be able to add events through this page as well. To d
   <img src="https://github.com/user-attachments/assets/55138270-fd03-4462-a2a7-3dbb12d5fb58" width="50%" style="max-width:400px;">
 </p>
 
+### Editing and Deleting Activities
+
+To update or delete an activity, click on the activity's card from the calendar. This action will give a popup which will allow you to edit or delete that activity. If you are deleting a recurring activity (such as events, courses, and workshifts), you will also have an option to delete all of the activity's occurrences or just the activity on that day. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b065c79-e2de-441d-8ffe-d72cf911b5ae" width="50%" style="max-width:400px;">
+</p>
+
+
+### Deleting Calendar Activities
+
 ### Agenda Panel
 
 The dashboard also has an agenda panel which shows what activities you have on that day. The agenda panel is accessed by clicking on the button circled in red.
@@ -30,4 +41,16 @@ From the agenda panel, you can click on one of your activities to show you where
 <p align="center">
   <img src="https://github.com/user-attachments/assets/da6901a2-4185-47cd-bbf9-0a104e669c1e" width="100%" style="max-width:900px;">
 </p>
+
+You can also get more information about your activities from the Agenda panel. This can be done by clicking on the open button on one of your activities. 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f9e523d0-1257-458b-bf04-f96db7e65d41" width="100%" style="max-width:900px;">
+</p>
+
+Then, you'll see your activity's details. You can also edit or delete your activity from this drawer.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cc7a4e70-289e-4ed8-8c8a-3d2bedeec60a" width="100%" style="max-width:900px;">
+</p>
+
+
 

@@ -8,7 +8,7 @@ The agenda page shows users their activities on view based on days. Initially, t
 
 You can filter activities on your agenda with 3 options: the search bar, activity type, and date range.
 
-### Search bar
+## Search bar
 With the search bar, you have 3 parameters for your lookup: name, location, and description of your activity. By default, the parameter is set to the activity's name. The parameter can be changed from the button to the right of the search bar.
 
 <p align="center">

@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/ChaseDow/senior_capstone/wiki/Welcome-to-the-CLEAR-Wiki!)
+* [Home](https://github.com/ChaseDow/senior_capstone/wiki/Home)
 
 **Menu**
 * [Dashboard](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)

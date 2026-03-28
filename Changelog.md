@@ -1,4 +1,4 @@
-## Sprint 4
+## Sprint #4
 - Added toast notifications
 - Past activities are now be dulled out on Dashboard
 - Added Work Shifts
@@ -17,7 +17,7 @@
 - Added User Notifications
 - Changed to Gemini for AI Chatting
 
-## Sprint 3
+## Sprint #3
 - Added Course Items
 - Fixed courses on the Dashboard disappearing when an event is deleted (until you refresh the page)
 - Fixed "content missing" for updated courses/events on Dashboard when Previous/Today/Next buttons were pressed 
@@ -30,7 +30,7 @@
 - Added Password Changing
 - Added Avatars for Users
 
-## Sprint 2
+## Sprint #2
 - Added Profile Page
 - Added Syllabus Page and Parsing for Course Creation
 - Cleaned up UI/UX
@@ -44,7 +44,7 @@
 - Fixed Courses to be User Scoped
 - Added Preview to Home Page
 
-## Sprint 1
+## Sprint #1
 - Added Agenda to Dashboard
 - Added Courses
 - Added Events

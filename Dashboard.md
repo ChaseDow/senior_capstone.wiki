@@ -17,7 +17,7 @@ There is also an option to be able to add events through this page as well. To d
 To update or delete an activity, click on the activity's card from the calendar. This action will give a popup which will allow you to edit or delete that activity. If you are deleting a recurring activity (such as events, courses, and workshifts), you will also have an option to delete all of the activity's occurrences or just the activity on that day. 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7b065c79-e2de-441d-8ffe-d72cf911b5ae" width="50%" style="max-width:400px;">
+  <img src="https://github.com/user-attachments/assets/7b065c79-e2de-441d-8ffe-d72cf911b5ae" width="100%" style="max-width:900px;">
 </p>
 
 

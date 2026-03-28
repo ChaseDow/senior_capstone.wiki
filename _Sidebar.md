@@ -15,11 +15,11 @@
 * [AI Chat](https://github.com/ChaseDow/senior_capstone/wiki/AI-Chat)
 
 **Notifications**
-* [User Notifications]
+* [User Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)
 
 **Profile Management and Customization**
-* [How to Access Profile Page]
-* [Changing Passwords]
-* [Customizing Avatar]
-* [Switching Themes]
-* [Deleting Account]
+* [Accessing Your Profile](https://github.com/ChaseDow/senior_capstone/wiki/Accessing-Your-Profile)
+* [Changing Passwords](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Passwords)
+* [Customizing Avatars](https://github.com/ChaseDow/senior_capstone/wiki/Customizing-Avatars)
+* [Changing Themes](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Themes)
+* [Deleting Accounts](https://github.com/ChaseDow/senior_capstone/wiki/Deleting-Accounts)

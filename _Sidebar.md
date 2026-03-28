@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/ChaseDow/senior_capstone/wiki/Home)
+* [Changelog](https://github.com/ChaseDow/senior_capstone/wiki/Changelog)
 
 **Menu**
 * [Dashboard](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)

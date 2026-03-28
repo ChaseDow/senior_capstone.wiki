@@ -4,7 +4,7 @@ The Work Shifts page is where you'd add your shift's time block to your planner.
   <img src="https://github.com/user-attachments/assets/bf7c7636-14e6-45b3-9439-07ad3120643c" width="100%" style="max-width:900px;">
 </p>
 
-### Adding Work Shifts 
+## Adding Work Shifts 
 
 To add a Work Shift, press the "New Shift" button.
 

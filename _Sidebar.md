@@ -1,4 +1,3 @@
-**Home**
 [Home](https://github.com/ChaseDow/senior_capstone/wiki)
 
 **Menu**

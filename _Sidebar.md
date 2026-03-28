@@ -17,7 +17,7 @@
 **Notifications**
 * [User Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)
 
-**Profile Management and Customization**
+**Profile**
 * [Accessing Your Profile](https://github.com/ChaseDow/senior_capstone/wiki/Accessing-Your-Profile)
 * [Changing Passwords](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Passwords)
 * [Customizing Avatars](https://github.com/ChaseDow/senior_capstone/wiki/Customizing-Avatars)

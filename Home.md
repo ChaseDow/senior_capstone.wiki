@@ -1,6 +1,8 @@
 Welcome to the CLEAR Wiki! 
 
-Here, you will find the documentation of our features, which are divided into several sections below:
+Here, you will find the changelog and documentation of our features, which are divided into several sections below:
+
+- [Changelog](https://github.com/ChaseDow/senior_capstone/wiki/Changelog)
 
 - [Menu](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)<br>
 

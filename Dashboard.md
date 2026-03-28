@@ -21,8 +21,6 @@ To update or delete an activity, click on the activity's card from the calendar.
 </p>
 
 
-### Deleting Calendar Activities
-
 ### Agenda Panel
 
 The dashboard also has an agenda panel which shows what activities you have on that day. The agenda panel is accessed by clicking on the button circled in red.

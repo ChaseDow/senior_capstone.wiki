@@ -6,4 +6,4 @@ Here, you will find the documentation of our features, which are divided into se
 
 [Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)<br>
 
-[Profile Management and Customization](https://github.com/ChaseDow/senior_capstone/wiki/Accessing-Your-Profile)<br>
+[Profile](https://github.com/ChaseDow/senior_capstone/wiki/Accessing-Your-Profile)<br>

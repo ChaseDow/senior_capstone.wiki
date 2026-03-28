@@ -1,6 +1,6 @@
 Here, you will find the documentation of our features, which are divided into several sections below:
 
-- [Menu](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)<br>
+- [Home](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)<br>
 
 - [Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)<br>
 

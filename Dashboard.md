@@ -4,7 +4,7 @@ The dashboard is a hub where users get the main functionality of the app all in 
   <img src="https://github.com/user-attachments/assets/589e2d11-ef27-4735-9fe0-8626789aff90" width="100%" style="max-width:900px;">
 </p>
 
-### Creating Events
+## Creating Events
 
 There is also an option to be able to add events through this page as well. To do this, you can hover on a timeslot in the calendar which will create a hover effect (shown below). Then, you can click it which will put you on the create event page.
 
@@ -12,7 +12,7 @@ There is also an option to be able to add events through this page as well. To d
   <img src="https://github.com/user-attachments/assets/55138270-fd03-4462-a2a7-3dbb12d5fb58" width="50%" style="max-width:400px;">
 </p>
 
-### Editing and Deleting Activities
+## Editing and Deleting Activities
 
 To update or delete an activity, click on the activity's card from the calendar. This action will give a popup which will allow you to edit or delete that activity. If you are deleting a recurring activity (such as events, courses, and workshifts), you will also have an option to delete all of the activity's occurrences or just the activity on that day. 
 
@@ -21,7 +21,7 @@ To update or delete an activity, click on the activity's card from the calendar.
 </p>
 
 
-### Agenda Panel
+## Agenda Panel
 
 The dashboard also has an agenda panel which shows what activities you have on that day. The agenda panel is accessed by clicking on the button circled in red.
 
@@ -50,7 +50,7 @@ Then, you'll see your activity's details. You can also edit or delete your activ
   <img src="https://github.com/user-attachments/assets/cc7a4e70-289e-4ed8-8c8a-3d2bedeec60a" width="100%" style="max-width:900px;">
 </p>
 
-### Draft Mode 
+## Draft Mode 
 The draft mode allows users to stage changes to their calendar without actually affecting their real calendars. The draft mode is only accessible from the dashboard and can be found in the image below. 
 
 <p align="center">

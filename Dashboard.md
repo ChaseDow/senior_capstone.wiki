@@ -1,4 +1,4 @@
-The dashboard is a hub where users get the main functionality of the app all in one page. It displays events, courses, course items, and workshifts on a calendar view with timeslots to the left. 
+The dashboard is a hub where users get the main functionality of the app all in one page. It displays events, courses, course items, and workshifts on a calendar view with timeslots to the left.  -
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/589e2d11-ef27-4735-9fe0-8626789aff90" width="100%" style="max-width:900px;">

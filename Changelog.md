@@ -1,6 +1,5 @@
 ## Sprint #5
 - Put your stuff here. Follow the format as shown below
-- Test
 
 ## Sprint #4
 - Added toast notifications

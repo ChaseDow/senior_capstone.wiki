@@ -21,6 +21,7 @@
 
 **Profile**
 * [Accessing Your Profile](https://github.com/ChaseDow/senior_capstone/wiki/Accessing-Your-Profile)
+* [Changing Usernames](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Usernames)
 * [Changing Passwords](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Passwords)
 * [Customizing Avatars](https://github.com/ChaseDow/senior_capstone/wiki/Customizing-Avatars)
 * [Changing Themes](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Themes)

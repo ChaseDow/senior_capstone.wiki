@@ -1,5 +1,32 @@
 ## Sprint #5
-- Put your stuff here. Follow the format as shown below
+- Fixed bug where left nav buttons on the profile page move as the user scrolls 
+- Updated seed file for developers 
+- Fixed bug where highlighting with recurring days disappears after invalid inputs 
+- Fixed bug with the eye icons being unaligned  
+- Fixed bug with Calendar icons not showing properly due to blending with the background 
+- Fixed bug with drag and drop text flashing
+- Fixed bug with dropdown text buttons and background being white on Chrome based browsers
+- Fixed bug with text being a different shade of white on autocomplete 
+- Allowed users to remove events imported through RSS import
+- Fixed bug with line near calendar dahsboard
+- Fixed Schedule not showing recurring events/course items/workshifts
+- Added usernames and options to change it
+- Fixed bug where white space in between user messages don't show up in AI chat
+- Workshifts has a duration field 
+- All required fields have an asterisk 
+- End date and duration now updates according to each other for Events/Workshifts
+- Added chatting system for Projects 
+- Added analytics page 
+- Added filter for Event/Courses/Workshifts on the Dashboard
+- Added Monthly view for Dashboard
+- AI is now a panel rather than a full page
+- Incorporated workshifts into the AI system
+- Added importing events through pdfs
+- Added parsing for office hours
+- Admins can now change passwords for users
+- Updated Landing Page to 
+- Syllabus Parsing is moved to Courses
+- Removed Documents, Syllabus, and AI Chat From Left Nav for less clutter
 
 ## Sprint #4
 - Added toast notifications

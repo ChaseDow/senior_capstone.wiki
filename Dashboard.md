@@ -65,5 +65,21 @@ Once you're in the draft mode, you can create, edit, and delete activities. Acti
 
 The discard button will remove all your staged changes while the apply button will update your actual calendar. 
 
+## Weekly and Monthly View
+
+By default, the dashboard is in weekly view. To change your view, press the button that you see on the dashboard. Then, you can toggle between weekly and monthly view. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/52aca6ed-7310-4933-8c4a-1c3c4015003d" width="100%" style="max-width:900px;">
+</p>
+
+Here is how the monthly view looks like. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b93f1f47-0aba-4cdc-b58b-6db1e8cc6431" width="100%" style="max-width:900px;">
+</p>
+
+
+
 
 

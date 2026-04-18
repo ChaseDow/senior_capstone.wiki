@@ -32,7 +32,7 @@ Then, give that link to your group partner. Once your partner pastes that link o
 
 ## How to See Project Members
 
-To see your project members, go to the "Invite" button. 
+To see your project members, go to the "Invite" button. You can also invite project members by typing their email there.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a27e5e30-388e-4e36-a17c-1401bc0e5f0e" width="100%" style="max-width:900px;">
@@ -42,6 +42,20 @@ Once you're there, you can see all the project members.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2f4ce84d-b23d-4f02-84eb-627c5d6ee2f0" width="100%" style="max-width:900px;">
+</p>
+
+## Chatting with Project Members
+
+To chat with project members, go to the chat button. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f4da0c53-110d-4b15-9eff-3f23f85b93d8" width="100%" style="max-width:900px;">
+</p>
+
+There, you can send messages to other members as well as receive messages. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aa7bf674-3813-4766-9c37-5346ac7c0e32" width="100%" style="max-width:900px;">
 </p>
 
 

@@ -7,6 +7,7 @@
 * [Dashboard](https://github.com/ChaseDow/senior_capstone/wiki/Dashboard)
 * [Schedule](https://github.com/ChaseDow/senior_capstone/wiki/Schedule)
 * [Agenda](https://github.com/ChaseDow/senior_capstone/wiki/Agenda)
+* [Analytics](https://github.com/ChaseDow/senior_capstone/wiki/Analytics)
 * [Courses](https://github.com/ChaseDow/senior_capstone/wiki/Courses)
 * [Events](https://github.com/ChaseDow/senior_capstone/wiki/Events)
 * [Projects](https://github.com/ChaseDow/senior_capstone/wiki/Projects)

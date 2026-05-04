@@ -1,3 +1,30 @@
+## Sprint #6
+- Added an option to compare between different drafts on the Analytics page
+- Added option to create Custom Themes for users  
+- Added Grades button to Courses
+- Set up SMTP server for email delivery 
+- Removed unused routes (Documents page and AI index page)
+- Added options to import and export your calendar in the settings
+- Added User permissions to Groups 
+- Renamed Projects to Groups
+- Added guardrails for AI
+- AI can now make bulk changes
+- Added restore option for draft operations
+- Added pending changes queue for draft
+- Fixed draft bugs
+- Added multiple drafts for users 
+- Made title clicking consistent for Events/Courses/Workshifts
+- Replaced emojis with icons
+- Fixed Bug where Left Nav randomly moves when going on certain pages
+- Added option to delete single occurrences for Courses and Repeating Workshifts
+- Added Delete All Buttons for Workshifts and Courses
+- Fixed bug where reset filters doesn't show up on Agenda
+- Updated flavicon to match the current logo
+- Added truncation on pages when text gets too long 
+- Added Autoscheduling for Events
+- Fixed bug where Agenda Headers are black on the Space Themes
+- Fixed bug where back buttons route to the dashboard instead of the previous page
+
 ## Sprint #5
 - Fixed bug where left nav buttons on the profile page move as the user scrolls 
 - Updated seed file for developers 

@@ -16,6 +16,8 @@
 * [Documents](https://github.com/ChaseDow/senior_capstone/wiki/Documents)
 * [AI Chat](https://github.com/ChaseDow/senior_capstone/wiki/AI-Chat)
 
+**Drafts**
+
 **Notifications**
 * [User Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)
 
@@ -24,5 +26,7 @@
 * [Changing Usernames](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Usernames)
 * [Changing Passwords](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Passwords)
 * [Customizing Avatars](https://github.com/ChaseDow/senior_capstone/wiki/Customizing-Avatars)
+* [Importing Calendars]
+* [Exporting Calendars]
 * [Changing Themes](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Themes)
 * [Deleting Accounts](https://github.com/ChaseDow/senior_capstone/wiki/Deleting-Accounts)

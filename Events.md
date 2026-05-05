@@ -42,4 +42,12 @@ After pressing "Preview" you'll enter a page that allows you to see all the impo
   <img src="https://github.com/user-attachments/assets/056e78c7-a422-408f-b04b-484a94bd403a" width="100%" style="max-width:900px;">
 </p>
 
+### Autoscheduling on Events
+
+With Events, there is also an option to autoschedule. The autoscheduling works by first picking a time duration and then toggling it. It then finding a timeslot that doesn't conflict with your schedule. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a4b0a802-cb70-4944-ba1b-e1b023c73dd5" width="100%" style="max-width:900px;">
+</p>
+
 

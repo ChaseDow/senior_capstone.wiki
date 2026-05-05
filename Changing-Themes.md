@@ -24,4 +24,17 @@ Below are some examples of how themes look across the dashboard.
   <img src="https://github.com/user-attachments/assets/72e5fdc7-fb12-4a71-89ac-d7fa800f5198" width="100%" style="max-width:900px;">
 </p>
 
+### Customizing Your Own Theme 
+
+You can also make your own theme by going to the Custom Section.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2371430f-864d-4f12-a59b-8baed0486d2e" width="100%" style="max-width:900px;">
+</p>
+
+There, you can pick different colors for different parts of the planner app. 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f7149bfa-a8c4-432d-8bae-e548b848874b" width="100%" style="max-width:900px;">
+</p>
+
 

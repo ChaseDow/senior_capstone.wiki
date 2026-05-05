@@ -9,3 +9,9 @@ The user can also get more insights into their week by scrolling down.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/335578bf-5f9f-4b71-b272-c4ce131ccbf2" width="100%" style="max-width:900px;">
 </p>
+
+Additionally, users can also compare between different drafts on the Analytics page. This feature can be accessed by the compare button.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2fbfc86b-3695-4667-8d46-fb4748946578" width="100%" style="max-width:900px;">
+</p>

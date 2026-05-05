@@ -58,5 +58,11 @@ There, you can send messages to other members as well as receive messages.
   <img src="https://github.com/user-attachments/assets/aa7bf674-3813-4766-9c37-5346ac7c0e32" width="100%" style="max-width:900px;">
 </p>
 
+If you are the owner of the group, you can set permissions for members of the group. Viewers can only see the calendar while editors can make changes to the calendar. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6949d5-6d1c-4034-a15e-9a5d4fa1fd10" width="100%" style="max-width:900px;">
+</p>
+
 
 

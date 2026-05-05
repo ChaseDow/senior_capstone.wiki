@@ -10,7 +10,7 @@
 * [Analytics](https://github.com/ChaseDow/senior_capstone/wiki/Analytics)
 * [Courses](https://github.com/ChaseDow/senior_capstone/wiki/Courses)
 * [Events](https://github.com/ChaseDow/senior_capstone/wiki/Events)
-* [Projects](https://github.com/ChaseDow/senior_capstone/wiki/Projects)
+* [Groups](https://github.com/ChaseDow/senior_capstone/wiki/Groups)
 * [Work Shifts](https://github.com/ChaseDow/senior_capstone/wiki/Work-Shifts)
 * [Syllabus](https://github.com/ChaseDow/senior_capstone/wiki/Syllabus)
 * [Documents](https://github.com/ChaseDow/senior_capstone/wiki/Documents)

@@ -17,6 +17,7 @@
 * [AI Chat](https://github.com/ChaseDow/senior_capstone/wiki/AI-Chat)
 
 **Drafts**
+* [Drafts](https://github.com/ChaseDow/senior_capstone/wiki/Drafts)
 
 **Notifications**
 * [User Notifications](https://github.com/ChaseDow/senior_capstone/wiki/User-Notifications)

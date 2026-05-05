@@ -26,7 +26,7 @@
 * [Changing Usernames](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Usernames)
 * [Changing Passwords](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Passwords)
 * [Customizing Avatars](https://github.com/ChaseDow/senior_capstone/wiki/Customizing-Avatars)
-* [Importing Calendars]
-* [Exporting Calendars]
+* [Importing Calendars](https://github.com/ChaseDow/senior_capstone/wiki/Importing-Calendars)
+* [Exporting Calendars](https://github.com/ChaseDow/senior_capstone/wiki/Exporting-Calendars)
 * [Changing Themes](https://github.com/ChaseDow/senior_capstone/wiki/Changing-Themes)
 * [Deleting Accounts](https://github.com/ChaseDow/senior_capstone/wiki/Deleting-Accounts)

@@ -50,21 +50,6 @@ Then, you'll see your activity's details. You can also edit or delete your activ
   <img src="https://github.com/user-attachments/assets/cc7a4e70-289e-4ed8-8c8a-3d2bedeec60a" width="100%" style="max-width:900px;">
 </p>
 
-## Draft Mode 
-The draft mode allows users to stage changes to their calendar without actually affecting their real calendars. The draft mode is only accessible from the dashboard and can be found in the image below. 
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d59cd81d-4959-4138-be6c-dbd75061a1c8" width="100%" style="max-width:900px;">
-</p>
-
-Once you're in the draft mode, you can create, edit, and delete activities. Activities created in the draft mode will have a "New" label" (shown in the screenshot below). Likewise edited activities will have an "Edit" label and deleted activities will have a "Removed" label. 
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7d5512ea-7fe1-43bf-8b06-96baa21fff73" width="100%" style="max-width:900px;">
-</p>
-
-The discard button will remove all your staged changes while the apply button will update your actual calendar. 
-
 ## Weekly and Monthly View
 
 By default, the dashboard is in weekly view. To change your view, press the button that you see on the dashboard. Then, you can toggle between weekly and monthly view. 
